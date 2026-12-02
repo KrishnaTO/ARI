@@ -115,9 +115,9 @@ HGNC_TSV = (
 )
 
 LOINC_CSV = (
-    "LOINC_NUM,COMPONENT,LONG_COMMON_NAME,SHORTNAME,RELATEDNAMES2,STATUS\n"
-    '4548-4,Hemoglobin A1c/Hemoglobin.total,Hemoglobin A1c/Hemoglobin.total in Blood,HbA1c MFr Bld,"A1C; Glycohemoglobin;;Glycated hemoglobin ",ACTIVE\n'
-    "1-1,Old,Old test,Old SN,,DEPRECATED\n"
+    "LOINC_NUM,COMPONENT,SYSTEM,LONG_COMMON_NAME,SHORTNAME,RELATEDNAMES2,STATUS,COMMON_TEST_RANK\n"
+    '4548-4,Hemoglobin A1c/Hemoglobin.total,Bld,Hemoglobin A1c/Hemoglobin.total in Blood,HbA1c MFr Bld,"A1C; Glycohemoglobin;;Glycated hemoglobin ",ACTIVE,55\n'
+    "1-1,Old,Bld,Old test,Old SN,,DEPRECATED,\n"
 )
 
 IEDB_CSV = (
@@ -192,6 +192,7 @@ def test_read_loinc_active_only_with_split_synonyms(tmp_path):
     assert t.label == "Hemoglobin A1c/Hemoglobin.total in Blood"
     assert t.synonyms == ["HbA1c MFr Bld", "Hemoglobin A1c/Hemoglobin.total", "A1C", "Glycohemoglobin", "Glycated hemoglobin"]
     assert (t.parents, t.release) == ([], "")
+    assert (t.component, t.system, t.rank) == ("Hemoglobin A1c/Hemoglobin.total", "Bld", 55)
 
 
 def test_read_iedb_bcell_two_line_header(tmp_path):

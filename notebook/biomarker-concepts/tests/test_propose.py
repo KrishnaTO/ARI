@@ -310,3 +310,30 @@ def test_a_target_on_an_unlinked_parent_shows_its_childs_entries():
     [created] = by(rows, "concept", "new:LGI1")
     assert entry_ids(target) == entry_ids(created) == ["Ab_1"]
     assert target.diseases == created.diseases == "ARI_0000001 Disease one"
+
+
+def loinc_term(code, label, component, system, rank, synonyms=()):
+    return sources.LoincTerm(code, label, list(synonyms), [], "", component, system, rank)
+
+
+LOINC = {t.id: t for t in [
+    loinc_term("107193-5", "Platelets in Blood by count --in presence of EDTA", "Platelets", "Bld", 0, ["Platelet count"]),
+    loinc_term("777-3", "Platelets [#/volume] in Blood by Automated count", "Platelets", "Bld", 28, ["Platelet count"]),
+    loinc_term("61151-7", "Albumin in Serum or Plasma by BCG", "Albumin", "Ser/Plas", 74),
+    loinc_term("1751-7", "Albumin [Mass/volume] in Serum or Plasma", "Albumin", "Ser/Plas", 39),
+    loinc_term("1754-1", "Albumin [Mass/volume] in Urine", "Albumin", "Urine", 300),
+]}
+
+
+def test_loinc_prefers_the_most_common_test_among_shared_names():
+    [m], _ = propose.match_test(["Platelet count"], propose.loinc_index(LOINC))
+    assert (m.action, m.iri, m.judgement) == ("closeMatch", "https://loinc.org/777-3", True)
+
+
+def test_loinc_matches_a_specimen_and_its_component_as_a_judgement():
+    index = propose.loinc_index(LOINC)
+    [m], _ = propose.match_test(["Serum albumin"], index)
+    assert (m.action, m.iri, m.judgement) == ("closeMatch", "https://loinc.org/1751-7", True)
+    [m], _ = propose.match_test(["Urine albumin"], index)
+    assert m.iri == "https://loinc.org/1754-1"
+    assert propose.match_test(["Skin biopsy"], index)[0] == []

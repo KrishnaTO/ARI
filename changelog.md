@@ -1,5 +1,26 @@
 # Changelog
 
+## claude/project-thread-r417pd
+
+Proposes the `tests` biomarker review: a shared ARIB concept for every clinical biomarker entry.
+Report 13 added 32 clinical biomarkers that no concept named, so each one raised a
+`biomarker-unmapped` warning, as did the 18 older test entries. The OWL shows every row applied;
+nothing is final until `review/tests.tsv` is decided and `apply_review.py` rewrites the files.
+
+- `notebook/biomarker-concepts/review/tests.tsv`: 139 rows. There are 43 concepts covering all 50
+  test entries. Four of those concepts are judgements that split a bundle ("Blood urea nitrogen and
+  creatinine", "Blood ketones and pH"). There are 18 LOINC `closeMatch` rows and 25 `no_term` rows.
+  The notes give a corrected LOINC code for two wrong matches (pH, urine osmolality) and a suggested
+  code for 14 `no_term` rows that LOINC does cover (panels such as the CBC, and tests such as
+  triglycerides). Those need a reject and the code added after merge.
+- LOINC matching was tested on the real release for the first time, using LOINC 2.83. Many codes
+  share a related name, so picking the lowest code number chose "pH" as a SARS-CoV-2 test. The
+  matcher now picks the code with the best `COMMON_TEST_RANK`. It also matches a label that opens with
+  a specimen ("Serum albumin") to a LOINC component measured in that specimen. That took the matched
+  concepts from 7 to 18.
+- `ari_loinc.owl` is rebuilt with the 18 linked codes. With the preview applied, the validator goes
+  from 739 to 689 warnings.
+
 ## claude/project-thread-a0w16i
 
 Applies the curator's decisions on report 13's second pass (2026-12-02) to the ontology. The 183

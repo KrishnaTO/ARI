@@ -19,6 +19,490 @@
         <owl:imports rdf:resource="http://www.aurint.org/ontologies/ari_pr"/>
         <rdfs:comment>Shared ARI biomarker concepts: ARIB classes under Autoantibody, Antigen and ClinicalBiomarker. Empty until those concepts are added.</rdfs:comment>
     </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000001 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000001">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <oboInOwl:id>ARIB:0000001</oboInOwl:id>
+        <rdfs:label>Blood ketones</rdfs:label>
+        <skos:closeMatch rdf:resource="https://loinc.org/2513-0"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000002 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000002">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <oboInOwl:id>ARIB:0000002</oboInOwl:id>
+        <rdfs:label>Blood urea nitrogen</rdfs:label>
+        <skos:closeMatch rdf:resource="https://loinc.org/3094-0"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000003 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000003">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <oboInOwl:id>ARIB:0000003</oboInOwl:id>
+        <rdfs:label>creatinine</rdfs:label>
+        <skos:closeMatch rdf:resource="https://loinc.org/2160-0"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000004 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000004">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <oboInOwl:id>ARIB:0000004</oboInOwl:id>
+        <rdfs:label>pH</rdfs:label>
+        <skos:closeMatch rdf:resource="https://loinc.org/5803-2"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000005 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000005">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000005</oboInOwl:id>
+        <rdfs:label>24-hour urine protein</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000006 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000006">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000006</oboInOwl:id>
+        <rdfs:label>Active stand or tilt-table test</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000007 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000007">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000007</oboInOwl:id>
+        <rdfs:label>Adrenal function tests</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000008 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000008">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000008</oboInOwl:id>
+        <rdfs:label>Aortic imaging</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000009 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000009">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <oboInOwl:id>ARIB:0000009</oboInOwl:id>
+        <rdfs:label>Blood glucose</rdfs:label>
+        <skos:closeMatch rdf:resource="https://loinc.org/2345-7"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000010 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000010">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <oboInOwl:id>ARIB:0000010</oboInOwl:id>
+        <rdfs:label>Blood oxygen</rdfs:label>
+        <skos:closeMatch rdf:resource="https://loinc.org/11556-8"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000011 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000011">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000011</oboInOwl:id>
+        <rdfs:label>Bronchoalveolar lavage fluid</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000012 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000012">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <oboInOwl:id>ARIB:0000012</oboInOwl:id>
+        <rdfs:label>C-peptide</rdfs:label>
+        <skos:closeMatch rdf:resource="https://loinc.org/1986-9"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000013 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000013">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000013</oboInOwl:id>
+        <rdfs:label>Complete blood count</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000014 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000014">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000014</oboInOwl:id>
+        <rdfs:label>Fasting plasma glucose</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000015 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000015">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <oboInOwl:id>ARIB:0000015</oboInOwl:id>
+        <rdfs:label>HbA1c</rdfs:label>
+        <skos:closeMatch rdf:resource="https://loinc.org/4548-4"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000016 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000016">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000016</oboInOwl:id>
+        <rdfs:label>Hemolysis markers</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000017 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000017">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000017</oboInOwl:id>
+        <rdfs:label>Ketones (beta-hydroxybutyrate)</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000018 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000018">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000018</oboInOwl:id>
+        <rdfs:label>Liver function tests</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000019 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000019">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000019</oboInOwl:id>
+        <rdfs:label>Liver transaminases</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000020 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000020">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000020</oboInOwl:id>
+        <rdfs:label>OGTT</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000021 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000021">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000021</oboInOwl:id>
+        <rdfs:label>Peripheral blood smear</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000022 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000022">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <oboInOwl:id>ARIB:0000022</oboInOwl:id>
+        <rdfs:label>Platelet count</rdfs:label>
+        <skos:closeMatch rdf:resource="https://loinc.org/777-3"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000023 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000023">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <oboInOwl:id>ARIB:0000023</oboInOwl:id>
+        <rdfs:label>Postcoital test</rdfs:label>
+        <skos:closeMatch rdf:resource="https://loinc.org/4464-4"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000024 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000024">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000024</oboInOwl:id>
+        <rdfs:label>Random plasma glucose</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000025 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000025">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000025</oboInOwl:id>
+        <rdfs:label>Retinal angiography</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000026 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000026">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000026</oboInOwl:id>
+        <rdfs:label>Semen analysis: sperm agglutination</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000027 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000027">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000027</oboInOwl:id>
+        <rdfs:label>Semen analysis: sperm motility</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000028 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000028">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <oboInOwl:id>ARIB:0000028</oboInOwl:id>
+        <rdfs:label>Serum albumin</rdfs:label>
+        <skos:closeMatch rdf:resource="https://loinc.org/1751-7"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000029 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000029">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <oboInOwl:id>ARIB:0000029</oboInOwl:id>
+        <rdfs:label>Serum calcium</rdfs:label>
+        <skos:closeMatch rdf:resource="https://loinc.org/17861-6"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000030 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000030">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <oboInOwl:id>ARIB:0000030</oboInOwl:id>
+        <rdfs:label>Serum creatine kinase</rdfs:label>
+        <skos:closeMatch rdf:resource="https://loinc.org/2157-6"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000031 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000031">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000031</oboInOwl:id>
+        <rdfs:label>Serum immunoglobulins</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000032 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000032">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <oboInOwl:id>ARIB:0000032</oboInOwl:id>
+        <rdfs:label>Serum lipids</rdfs:label>
+        <skos:closeMatch rdf:resource="https://loinc.org/2569-2"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000033 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000033">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <oboInOwl:id>ARIB:0000033</oboInOwl:id>
+        <rdfs:label>Serum sodium</rdfs:label>
+        <skos:closeMatch rdf:resource="https://loinc.org/2951-2"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000034 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000034">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000034</oboInOwl:id>
+        <rdfs:label>Serum triglycerides</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000035 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000035">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000035</oboInOwl:id>
+        <rdfs:label>Sex hormone levels</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000036 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000036">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000036</oboInOwl:id>
+        <rdfs:label>Skin biopsy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000037 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000037">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000037</oboInOwl:id>
+        <rdfs:label>Skin punch biopsy: intraepidermal nerve fiber density</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000038 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000038">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000038</oboInOwl:id>
+        <rdfs:label>Small intestinal biopsy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000039 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000039">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000039</oboInOwl:id>
+        <rdfs:label>Thyroid function tests</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000040 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000040">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <oboInOwl:id>ARIB:0000040</oboInOwl:id>
+        <rdfs:label>Urine blood</rdfs:label>
+        <skos:closeMatch rdf:resource="https://loinc.org/53963-5"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000041 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000041">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <ari-disease:ARI_NoConcept>no term</ari-disease:ARI_NoConcept>
+        <oboInOwl:id>ARIB:0000041</oboInOwl:id>
+        <rdfs:label>Urine lipids</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000042 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000042">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <oboInOwl:id>ARIB:0000042</oboInOwl:id>
+        <rdfs:label>Urine osmolality</rdfs:label>
+        <skos:closeMatch rdf:resource="https://loinc.org/114502-8"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000043 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000043">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
+        <oboInOwl:id>ARIB:0000043</oboInOwl:id>
+        <rdfs:label>Urine protein</rdfs:label>
+        <skos:closeMatch rdf:resource="https://loinc.org/2887-8"/>
+    </owl:Class>
 </rdf:RDF>
 
 

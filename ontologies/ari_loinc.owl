@@ -29,6 +29,179 @@
     <!-- http://www.geneontology.org/formats/oboInOwl#id -->
 
     <owl:AnnotationProperty rdf:about="http://www.geneontology.org/formats/oboInOwl#id"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://loinc.org/114502-8 -->
+
+    <owl:Class rdf:about="https://loinc.org/114502-8">
+        <oboInOwl:id>114502-8</oboInOwl:id>
+        <rdfs:label>Osmolality of 24 hour Urine by calculation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://loinc.org/11556-8 -->
+
+    <owl:Class rdf:about="https://loinc.org/11556-8">
+        <oboInOwl:id>11556-8</oboInOwl:id>
+        <rdfs:label>Oxygen [Partial pressure] in Blood</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://loinc.org/1751-7 -->
+
+    <owl:Class rdf:about="https://loinc.org/1751-7">
+        <oboInOwl:id>1751-7</oboInOwl:id>
+        <rdfs:label>Albumin [Mass/volume] in Serum or Plasma</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://loinc.org/17861-6 -->
+
+    <owl:Class rdf:about="https://loinc.org/17861-6">
+        <oboInOwl:id>17861-6</oboInOwl:id>
+        <rdfs:label>Calcium [Mass/volume] in Serum or Plasma</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://loinc.org/1986-9 -->
+
+    <owl:Class rdf:about="https://loinc.org/1986-9">
+        <oboInOwl:id>1986-9</oboInOwl:id>
+        <rdfs:label>C peptide [Mass/volume] in Serum or Plasma</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://loinc.org/2157-6 -->
+
+    <owl:Class rdf:about="https://loinc.org/2157-6">
+        <oboInOwl:id>2157-6</oboInOwl:id>
+        <rdfs:label>Creatine kinase [Enzymatic activity/volume] in Serum or Plasma</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://loinc.org/2160-0 -->
+
+    <owl:Class rdf:about="https://loinc.org/2160-0">
+        <oboInOwl:id>2160-0</oboInOwl:id>
+        <rdfs:label>Creatinine [Mass/volume] in Serum or Plasma</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://loinc.org/2345-7 -->
+
+    <owl:Class rdf:about="https://loinc.org/2345-7">
+        <oboInOwl:id>2345-7</oboInOwl:id>
+        <rdfs:label>Glucose [Mass/volume] in Serum or Plasma</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://loinc.org/2513-0 -->
+
+    <owl:Class rdf:about="https://loinc.org/2513-0">
+        <oboInOwl:id>2513-0</oboInOwl:id>
+        <rdfs:label>Ketones [Presence] in Serum or Plasma</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://loinc.org/2569-2 -->
+
+    <owl:Class rdf:about="https://loinc.org/2569-2">
+        <oboInOwl:id>2569-2</oboInOwl:id>
+        <rdfs:label>Lipids [Mass/volume] in Serum</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://loinc.org/2887-8 -->
+
+    <owl:Class rdf:about="https://loinc.org/2887-8">
+        <oboInOwl:id>2887-8</oboInOwl:id>
+        <rdfs:label>Protein [Presence] in Urine</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://loinc.org/2951-2 -->
+
+    <owl:Class rdf:about="https://loinc.org/2951-2">
+        <oboInOwl:id>2951-2</oboInOwl:id>
+        <rdfs:label>Sodium [Moles/volume] in Serum or Plasma</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://loinc.org/3094-0 -->
+
+    <owl:Class rdf:about="https://loinc.org/3094-0">
+        <oboInOwl:id>3094-0</oboInOwl:id>
+        <rdfs:label>Urea nitrogen [Mass/volume] in Serum or Plasma</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://loinc.org/4464-4 -->
+
+    <owl:Class rdf:about="https://loinc.org/4464-4">
+        <oboInOwl:id>4464-4</oboInOwl:id>
+        <rdfs:label>Cervical Mucus Penetration Test [Interpretation] in Semen</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://loinc.org/4548-4 -->
+
+    <owl:Class rdf:about="https://loinc.org/4548-4">
+        <oboInOwl:id>4548-4</oboInOwl:id>
+        <rdfs:label>Hemoglobin A1c/Hemoglobin.total in Blood</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://loinc.org/53963-5 -->
+
+    <owl:Class rdf:about="https://loinc.org/53963-5">
+        <oboInOwl:id>53963-5</oboInOwl:id>
+        <rdfs:label>Blood [Presence] in Urine by Visual</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://loinc.org/5803-2 -->
+
+    <owl:Class rdf:about="https://loinc.org/5803-2">
+        <oboInOwl:id>5803-2</oboInOwl:id>
+        <rdfs:label>pH of Urine by Test strip</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://loinc.org/777-3 -->
+
+    <owl:Class rdf:about="https://loinc.org/777-3">
+        <oboInOwl:id>777-3</oboInOwl:id>
+        <rdfs:label>Platelets [#/volume] in Blood by Automated count</rdfs:label>
+    </owl:Class>
 </rdf:RDF>
 
 
