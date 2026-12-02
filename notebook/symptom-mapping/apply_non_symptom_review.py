@@ -9,7 +9,18 @@ Every row whose decision is "accept" is handled here, or the script stops. A row
     associated disease. HELD names where, and the script checks that it is there;
   - an edit (EDITS, and the heading rules below): a symptomDescription or likelihood on entries the
     disease lists, a symptom restored, a trigger, treatment or associated disease added, or a
-    sentence added to the description.
+    sentence added to the description;
+  - a proposal of the second pass (review_listed_symptoms.py), read from `proposed` itself:
+    "split: <part>; <part>", or a single "hasBiomarker: ..." or "ARI_AssociatedDisease: ...".
+    A part "<label> (ARIS:nnnnnnn)" or "<label> (new)" becomes a Symptom individual the disease
+    lists, linked to that ARIS class (a new one from NEW_SYMPTOMS); a "hasBiomarker:" part a
+    ClinicalBiomarker from BIOMARKERS; an "ARI_AssociatedDisease:" part an associated disease;
+    a "no field:" part nothing. A part without a field of its own continues the field before it.
+    The row's note can give the new symptoms a symptomDescription ("'exertional' becomes the
+    symptomDescription", "... of each part", "... of Dizziness").
+
+Every accepted row's individual, except a restored one, ends obsolete and listed by no disease: the
+first pass found them so already, and a second-pass entry is replaced by what it splits into.
 
 A heading's proposal applies to the entries it heads (the row's `after`): a stage or population
 heading becomes their symptomDescription, a frequency heading their likelihood. Each changed disease
@@ -41,6 +52,148 @@ NEW_CLASSES = {
     "ARIS_0000766": dict(label="Post-exertional malaise", parent=ARIS + "ARIS_0000301",  # Malaise
                          exact=[OBO + "HP_0030973"],  # Postexertional symptom exacerbation
                          broad=[OBO + "SYMP_0019176"]),  # malaise: SYMP has no narrower term
+}
+
+# ARIS classes the second pass names "(new)": label -> (parent, exact matches, broad matches). The
+# parent is an ARIS id, a SYMP id in ari_symp.owl, or the label of another class here. Matches are
+# HPO terms (checked against hp.obo 2026-09-01) and SYMP terms the slice holds, so the slice does
+# not change; a class with no SYMP match here takes its parent's as a broadMatch. A class gets the
+# next free ARIS id when it is made.
+NEW_SYMPTOMS = {
+    "Abdominal fullness": ("ARIS_0000004", [], ["SYMP:0000188"]),
+    "Abdominal tenderness": ("ARIS_0000530", [], ["SYMP:0020065"]),
+    "Abnormal behavior during sleep": ("ARIS_0000485", ["HP:0025234"], []),
+    "Abnormal eye movements": ("SYMP_0019163", ["HP:0000496"], []),
+    "Agitation": ("ARIS_0000031", ["HP:0000713"], []),
+    "Allodynia": ("ARIS_0000350", ["HP:0012533"], []),
+    "Altered perception": ("SYMP_0000682", ["HP:5200216"], []),
+    "Altered sweating": ("SYMP_0000488", ["HP:0040127"], []),
+    "Anasarca": ("ARIS_0000163", ["HP:0012050", "SYMP:0000433"], []),
+    "Apathy": ("ARIS_0000031", ["HP:0000741"], []),
+    "Autonomic dysfunction": ("SYMP_0000480", ["HP:0012332"], []),
+    "Cachexia": ("ARIS_0000582", ["HP:0004326", "SYMP:0000402"], []),
+    "Catatonia": ("ARIS_0000009", [], []),
+    "Central scotoma": ("ARIS_0000565", ["HP:0000603"], ["SYMP:0020009"]),
+    "Cerebellar ataxia": ("ARIS_0000245", ["HP:0001251"], ["SYMP:0000005"]),
+    "Chorea": ("ARIS_0000254", ["HP:0002072"], []),
+    "Conjunctivitis": ("ARIS_0000174", ["HP:0000509", "SYMP:0000128"], []),
+    "Cyanosis": ("ARIS_0000475", ["HP:0000961", "SYMP:0000537"], []),
+    "Delirium": ("ARIS_0000098", ["HP:0031258"], []),
+    "Derealization": ("SYMP_0000682", ["HP:5200218"], []),
+    "Disinhibition": ("ARIS_0000031", ["HP:0000734"], []),
+    "Dry, cracked lips": ("SYMP_0000386", ["HP:0040181"], []),
+    "Dysesthesia": ("SYMP_0000745", ["HP:0012534"], ["SYMP:0000536"]),
+    "Dystonia": ("ARIS_0000254", ["HP:0001332"], []),
+    "Enlarged liver": ("SYMP_0000180", ["HP:0002240"], []),
+    "Enlarged spleen": ("SYMP_0019141", ["HP:0001744"], []),
+    "Exaggerated startle": ("ARIS_0000254", ["HP:0002267"], []),
+    "Excess hair growth": ("ARIS_0000079", ["HP:0001007"], []),
+    "Flank pain": ("ARIS_0000350", ["HP:0030157"], []),
+    "Gastrointestinal dysmotility": ("SYMP_0000459", ["HP:0002579"], []),
+    "Gastroparesis": ("Gastrointestinal dysmotility", ["HP:0002578"], []),
+    "Hyperalgesia": ("ARIS_0000350", [], ["HP:0012534", "SYMP:0000300"]),
+    "Hypersexuality": ("ARIS_0000031", ["HP:5200321"], []),
+    "Intestinal pseudo-obstruction": ("Gastrointestinal dysmotility", ["HP:0004389"], []),
+    "Laryngospasm": ("SYMP_0000385", ["HP:0025425"], []),
+    "Lichenoid lesions": ("ARIS_0000275", ["HP:0031452"], []),
+    "Limited eye movement": ("Abnormal eye movements", [], ["HP:0000496"]),
+    "Maculopapular rash": ("ARIS_0000417", ["HP:0040186"], []),
+    "Malabsorption": ("SYMP_0000459", ["HP:0002024"], []),
+    "Mucosal blisters": ("ARIS_0000042", [], ["SYMP:0000009"]),
+    "Mucosal erosions": ("SYMP_0000092", [], []),
+    "Muscle fasciculations": ("SYMP_0000183", ["HP:0002380"], []),
+    "Myoclonus": ("ARIS_0000254", ["HP:0001336"], []),
+    "Myokymia": ("SYMP_0000183", ["HP:0002411"], []),
+    "Nail pitting": ("ARIS_0000080", ["HP:0001803"], []),
+    "Neck stiffness": ("ARIS_0000498", ["HP:0025258"], []),
+    "Opsoclonus": ("Abnormal eye movements", ["HP:0010543"], []),
+    "Oral mucosal erosions": ("Mucosal erosions", [], []),
+    "Perioral tingling": ("ARIS_0000543", [], []),
+    "Poikiloderma": ("ARIS_0000475", ["HP:0001029"], []),
+    "Psoriasis-like rash": ("ARIS_0000417", ["HP:0003765"], []),
+    "Pulmonary aspiration": ("SYMP_0000514", ["HP:0002835"], []),
+    "Recurrent sinopulmonary infections": ("ARIS_0000424", ["HP:0005425"], []),
+    "Red fingers or toes": ("ARIS_0000432", [], []),
+    "Red lips": ("SYMP_0000386", [], []),
+    "Reduced urine output": ("SYMP_0000486", ["HP:0100520"], []),
+    "Rough nails": ("ARIS_0000080", ["HP:0030804"], []),
+    "Sensory ataxia": ("ARIS_0000245", ["HP:0010871"], ["SYMP:0000005"]),
+    "Shawl sign rash": ("ARIS_0000417", ["HP:0025535"], []),
+    "Sleep apnea": ("ARIS_0000485", ["HP:0010535"], []),
+    "Slow heartbeat": ("SYMP_0000287", ["HP:0001662", "SYMP:0000231"], []),
+    "Status epilepticus": ("ARIS_0000454", ["HP:0002133"], []),
+    "Stupor": ("ARIS_0000016", [], ["SYMP:0000482"]),
+    "Swollen lymph nodes": ("SYMP_0019141", ["HP:0002716", "SYMP:0000521"], []),
+    "Target lesions": ("ARIS_0000275", [], []),
+    "Tenesmus": ("ARIS_0000057", ["HP:0012702", "SYMP:0000648"], []),
+    "Tingling of tongue": ("ARIS_0000543", [], []),
+    "Transient focal neurological deficits": ("SYMP_0000336", [], []),
+    "Unrefreshing sleep": ("ARIS_0000485", ["HP:5200292"], []),
+    "V-sign rash": ("ARIS_0000417", ["HP:0025536"], []),
+    "Virilization": ("SYMP_0000196", [], []),
+    "Warm, moist skin": ("ARIS_0000482", [], []),
+    "White spots on nails": ("ARIS_0000080", ["HP:0001820"], []),
+}
+
+# (ARI ID, "hasBiomarker:" text of the proposal) -> (label: what is measured, rdfs:comment: the
+# finding, markerType).
+BIOMARKERS = {
+    ("ARI:0001016", "low blood oxygen"): ("Blood oxygen", "Low blood oxygen (hypoxemic respiratory failure)", "Physiological"),
+    ("ARI:0001022", "microangiopathic hemolytic anemia (schistocytes on blood smear)"):
+        ("Peripheral blood smear", "Microangiopathic hemolytic anemia with fragmented schistocytes", "Cytological"),
+    ("ARI:0001022", "low platelet count"): ("Platelet count", "Severe consumptive thrombocytopenia", "Cytological"),
+    ("ARI:0001022", "high blood urea nitrogen and creatinine"):
+        ("Blood urea nitrogen and creatinine", "High blood urea nitrogen and creatinine (acute renal failure, azotemia)", "Biochemical"),
+    ("ARI:0001025", "low urine osmolality"): ("Urine osmolality", "Low urine osmolality (dilute urine)", "Biochemical"),
+    ("ARI:0001025", "high serum sodium"): ("Serum sodium", "High serum sodium (hypernatremia) when fluid access is restricted", "Biochemical"),
+    ("ARI:0001034", "low serum calcium"): ("Serum calcium", "Low serum calcium (hypocalcemia)", "Biochemical"),
+    ("ARI:0001035", "secondary adrenal insufficiency"): ("Adrenal function tests", "Secondary adrenal insufficiency", "Biochemical"),
+    ("ARI:0001035", "secondary hypothyroidism"): ("Thyroid function tests", "Secondary hypothyroidism", "Biochemical"),
+    ("ARI:0001035", "hypogonadism"): ("Sex hormone levels", "Hypogonadism", "Biochemical"),
+    ("ARI:0001038", "low blood cell counts"): ("Complete blood count", "Low blood cell counts", "Cytological"),
+    ("ARI:0001070", "low serum immunoglobulins"): ("Serum immunoglobulins", "Low serum immunoglobulins (hypogammaglobulinemia)", "Biochemical"),
+    ("ARI:0001075", "low serum immunoglobulins"): ("Serum immunoglobulins", "Low serum immunoglobulins (hypogammaglobulinemia)", "Biochemical"),
+    ("ARI:0001102", "serum albumin <3.0 g/dL"): ("Serum albumin", "Severe hypoalbuminemia (serum albumin <3.0 g/dL)", "Biochemical"),
+    ("ARI:0001102", "proteinuria >3.5 g/24h"): ("24-hour urine protein", "Nephrotic-range proteinuria (>3.5 g/24h)", "Biochemical"),
+    ("ARI:0001102", "hyperlipidemia"): ("Serum lipids", "Hyperlipidemia", "Biochemical"),
+    ("ARI:0001102", "lipiduria"): ("Urine lipids", "Lipiduria", "Biochemical"),
+    ("ARI:0001105", "high liver transaminases"): ("Liver transaminases", "Marked elevation of liver transaminases (transaminitis)", "Biochemical"),
+    ("ARI:0001113", "low blood glucose"):
+        ("Blood glucose", "Recurrent, severe spontaneous hypoglycemia, mainly 2–4 hours after a meal or after exercise", "Biochemical"),
+    ("ARI:0001114", "high blood glucose"):
+        ("Blood glucose", "Severe, refractory hyperglycemia despite extreme doses of exogenous insulin (>1,000 U/day)", "Biochemical"),
+    ("ARI:0001123", "low serum sodium"): ("Serum sodium", "Refractory hyponatremia (SIADH-like)", "Biochemical"),
+    ("ARI:0001141", "cholestasis and high liver transaminases"):
+        ("Liver function tests", "Transient neonatal cholestasis and elevated hepatic transaminases", "Biochemical"),
+    ("ARI:0001141", "low platelet or neutrophil count"):
+        ("Complete blood count", "Transient neonatal thrombocytopenia or neutropenia", "Cytological"),
+    ("ARI:0001151", "intravascular hemolysis"): ("Hemolysis markers", "Acute severe intravascular hemolysis", "Biochemical"),
+    ("ARI:0001165", "serum triglycerides >1,000–2,000 mg/dL"):
+        ("Serum triglycerides", "Refractory extreme hypertriglyceridemia (>1,000–2,000 mg/dL) with lactescent/milky serum", "Biochemical"),
+    ("ARI:0001215", "ketoacidosis"): ("Blood ketones and pH", "Fulminant ketoacidosis", "Biochemical"),
+    ("ARI:0001220", "low serum albumin"): ("Serum albumin", "Severe hypoalbuminemia from protein-losing enteropathy", "Biochemical"),
+    ("ARI:0001226", "microangiopathic hemolytic anemia (schistocytes on blood smear)"):
+        ("Peripheral blood smear", "Microangiopathic hemolytic anemia with schistocytes on blood smear", "Cytological"),
+    ("ARI:0001226", "low platelet count"): ("Platelet count", "Profound consumptive thrombocytopenia", "Cytological"),
+    ("ARI:0001226", "azotemia"): ("Blood urea nitrogen and creatinine", "Azotemia", "Biochemical"),
+    ("ARI:0001226", "proteinuria"): ("Urine protein", "Proteinuria", "Biochemical"),
+    ("ARI:0001226", "hematuria"): ("Urine blood", "Hematuria", "Biochemical"),
+}
+
+# (ARI ID, associated disease of a proposal) -> the value to write, where it is not the name itself,
+# or None where the disease already lists it under another wording.
+ASSOCIATED = {
+    ("ARI:0001105", "Autoimmune thyroiditis"): "Autoimmune thyroiditis (thyrotoxicosis followed by hypothyroidism)",
+    ("ARI:0001105", "Autoimmune hypophysitis"): None,  # "Autoimmune colitis / hypophysitis"
+    ("ARI:0001105", "Colitis"): None,  # "Autoimmune colitis / hypophysitis"
+    ("ARI:0001106", "Type 1 diabetes mellitus"): None,  # "Type 1 diabetes (neonatal onset)"
+    ("ARI:0001229", "Type 1 diabetes mellitus"): None,  # "Autoimmune endocrinopathies (Type 1 diabetes, ...)"
+    ("ARI:0001229", "Immune thrombocytopenia"): None,  # "Autoimmune cytopenias (AIHA, ITP, autoimmune neutropenia)"
+    ("ARI:0001229", "Autoimmune hemolytic anemia"): None,  # the same
+    ("ARI:0001229", "Autoimmune neutropenia"): None,  # the same
+    ("ARI:0001229", "Autoimmune enteropathy"): None,  # "Autoimmune enteropathy / early-onset inflammatory bowel disease"
+    ("ARI:0001070", "Autoimmune enteropathy"): None,  # "Autoimmune enteropathy / colitis"
+    ("ARI:0001153", "Obsessive-compulsive disorder"): None,  # "Obsessive-compulsive disorder (OCD)"
 }
 
 # Text a stage or population heading gives the entries under it, where it is not the heading less
@@ -97,6 +250,9 @@ HELD = {
         [("biomarker", "Markedly decreased progressive sperm forward motility")],
     ("ARI:0001228", "Completely normal cognition, sleep, and mood between distinct episodes"):
         [("comment", "completely normal between episodes")],
+    ("ARI:0001078", "Sensitivity to gluten"): [("trigger", "Ingestion of dietary gluten (wheat, barley, rye)")],
+    ("ARI:0001229", "Early-onset multi-organ autoimmunity starting in infancy/childhood"):
+        [("comment", "present in early childhood with multiorgan autoimmunity")],
 }
 
 # (ARI ID, entry) -> [edit]: ("describe", text, [entry labels]), ("restore", ARIS id),
@@ -119,6 +275,10 @@ EDITS = {
           ["Causes blisters on the chest, back and shoulders", "Itchy blisters"])],
     ("ARI:0001184", "Near sites of irritation"):
         [("describe", "Near sites of irritation", ["Firm bumps of tissue under the skin on your arms"])],
+    ("ARI:0001057", "In childhood-onset bullous pemphigoid associated with vaccination, the bullous lesions "
+                    "predominantly affect the palms, soles, and face"):
+        [("describe", "In childhood-onset disease after vaccination, mainly on the palms, soles and face",
+          ["Blisters in infants"])],
     ("ARI:0001202", "Very high risk of internal malignancy within 3 years of diagnosis"):
         [("associated", "Internal malignancy (very high risk within 3 years of diagnosis)")],
     ("ARI:0001224", "Refractoriness to IVIG with high response rate to rituximab"):
@@ -126,10 +286,21 @@ EDITS = {
          ("treatment", "Intravenous immunoglobulin", "80–90% of patients are refractory to it")],
 }
 
+# Decisions other than "accept". The curator's answers (2026-12-02): an examination finding to
+# "re-search for symptom" stays a symptom unless SYMP or HPO has a symptom for it; every one already
+# links to one (rdfs:subClassOf / skos match), so all stay listed. "symptom too broad" ("Mental
+# disorders") stays too, as the source names nothing more specific. A "category system" entry names a
+# body system, not a symptom, and is unlisted like the body-system headings.
+KEPT = {"re-search for symptom", "symptom too broad"}
+CATEGORY = "category system"
 NOTHING = re.compile(r"^(drop|no field|check the source)")
 STAGE_OR_POPULATION = re.compile(r"^qualifier: note the (stage|population) in symptomDescription of the entries under it$")
 FREQUENCY = "qualifier: set likelihood of the entries under it"
 SYMPTOM_IRI = re.compile(r"#Sym_(\d{7})_\d+$")
+FIELD = re.compile(r"^(hasBiomarker|ARI_AssociatedDisease|no field): ?(.*)$")
+SYMPTOM_PART = re.compile(r"^(.+) \((ARIS:\d{7}|new)\)$")
+ARI_ID_SUFFIX = re.compile(r" \(ARI:\d{7}\)$")
+DESCRIPTION = re.compile(r"'([^']+)' becomes the symptomDescription(?: of (.+))?$")
 
 
 def local_id(prefix, *parts):
@@ -152,6 +323,8 @@ class Record:
             if m and ind.findtext(RDFS + "label"):
                 self.symptom[f"ARI:{m.group(1)}", ind.findtext(RDFS + "label").strip().casefold()].append(ind)
         self.classes = {el.get(RDF + "about"): el for el in self.symptoms.findall(OWL + "Class")}
+        self.class_by_label = {el.findtext(RDFS + "label"): el for el in self.classes.values()}
+        self.next_symptom = 1 + max(int(iri.rsplit("_", 1)[1]) for iri in self.by_iri if SYMPTOM_IRI.search(iri))
         self.changed = collections.defaultdict(list)  # ARI ID -> [what changed]
 
     def linked(self, ari_id, prop):
@@ -261,6 +434,175 @@ def add_item(rec, ari_id, prop, cls, prefix, label, fields=()):
     rec.changed[ari_id].append(f"Added {cls}: {label}")
 
 
+def ensure_symptom_class(rec, label):
+    """The ARIS class labelled `label`, made from NEW_SYMPTOMS if ari_symptoms.owl lacks it."""
+    if label in rec.class_by_label:
+        return rec.class_by_label[label]
+    if label not in NEW_SYMPTOMS:
+        raise SystemExit(f"no ARIS class is labelled {label!r} and NEW_SYMPTOMS does not define it")
+    parent, exact, broad = NEW_SYMPTOMS[label]
+    if parent.startswith("ARIS_"):
+        parents = [ARIS + parent]
+    elif parent.startswith("SYMP_"):
+        parents = [OBO + parent, ARI_BASE + "Symptom"]
+    else:
+        parents = [ensure_symptom_class(rec, parent).get(RDF + "about")]
+    if not any(curie.startswith("SYMP:") for curie in exact + broad):
+        # Report 4 needs a SYMP match on every class: the nearest is the parent's.
+        broad = broad + [symp_of(rec, parents[0])]
+    number = 1 + max(int(iri.rsplit("_", 1)[1]) for iri in rec.classes)
+    aris_id = f"ARIS_{number:07d}"
+    cls = ET.SubElement(rec.symptoms, OWL + "Class", {RDF + "about": ARIS + aris_id})
+    for iri in parents:
+        ET.SubElement(cls, RDFS + "subClassOf", {RDF + "resource": iri})
+    ET.SubElement(cls, OBO_IN_OWL + "id").text = aris_id.replace("_", ":")
+    ET.SubElement(cls, RDFS + "label").text = label
+    for tag, curies in ((SKOS + "exactMatch", exact), (SKOS + "broadMatch", broad)):
+        for curie in curies:
+            ET.SubElement(cls, tag, {RDF + "resource": OBO + curie.replace(":", "_")})
+    rec.classes[ARIS + aris_id] = cls
+    rec.class_by_label[label] = cls
+    return cls
+
+
+def symp_of(rec, iri):
+    """The SYMP CURIE a parent stands for: itself, or an ARIS class's SYMP match."""
+    if iri.startswith(OBO + "SYMP_"):
+        return iri[len(OBO):].replace("_", ":")
+    cls = rec.classes[iri]
+    for tag in (SKOS + "exactMatch", SKOS + "broadMatch"):
+        for el in cls.findall(tag):
+            if el.get(RDF + "resource").startswith(OBO + "SYMP_"):
+                return el.get(RDF + "resource")[len(OBO):].replace("_", ":")
+    raise SystemExit(f"{iri} has no SYMP match")
+
+
+def add_symptom(rec, ari_id, label, aris, likelihood, description):
+    """List `label` on the disease, linked to ARIS class `aris` ("new": the class of that label),
+    unless the disease already lists a symptom of that class."""
+    if aris == "new":
+        cls = ensure_symptom_class(rec, label)
+    else:
+        cls = rec.classes.get(ARIS + aris.replace(":", "_"))
+        if cls is None:
+            raise SystemExit(f"{aris} is not a class in {os.path.relpath(SYMPTOMS, ROOT)}")
+    concept = cls.get(RDF + "about")
+    disease = rec.diseases[ari_id]
+    for ref in disease.findall(ARI + "hasSymptom"):
+        ind = rec.by_iri[ref.get(RDF + "resource")]
+        linked = ind.find(ARI + "sharedConcept")
+        if linked is not None and linked.get(RDF + "resource") == concept:
+            return
+    names = [cls.findtext(RDFS + "label")] + [el.text for el in cls.findall(SKOS + "altLabel")]
+    if label not in names:
+        ET.SubElement(cls, SKOS + "altLabel").text = label
+    iri = f"{ARI_BASE}Sym_{ari_id[4:]}_{rec.next_symptom}"
+    rec.next_symptom += 1
+    ind = ET.SubElement(rec.root, OWL + "NamedIndividual", {RDF + "about": iri})
+    ET.SubElement(ind, RDF + "type", {RDF + "resource": ARI_BASE + "Symptom"})
+    if likelihood:
+        ET.SubElement(ind, ARI + "likelihood").text = likelihood
+    if description:
+        ET.SubElement(ind, ARI + "symptomDescription").text = description
+    ET.SubElement(ind, ARI + "ARI_Obsolete").text = "false"
+    ET.SubElement(ind, ARI + "sharedConcept", {RDF + "resource": concept})
+    ET.SubElement(ind, RDFS + "label").text = label
+    ET.SubElement(disease, ARI + "hasSymptom", {RDF + "resource": iri})
+    rec.by_iri[iri] = ind
+    rec.symptom[ari_id, label.casefold()].append(ind)
+    rec.changed[ari_id].append(f"Added symptom '{label}' ({cls.findtext(OBO_IN_OWL + 'id')})")
+
+
+def add_biomarker(rec, ari_id, text):
+    if (ari_id, text) not in BIOMARKERS:
+        raise SystemExit(f"{ari_id} hasBiomarker {text!r}: BIOMARKERS does not define it")
+    label, comment, marker_type = BIOMARKERS[ari_id, text]
+    if any(el.findtext(RDFS + "label") == label and el.findtext(RDFS + "comment") == comment
+           for el in rec.linked(ari_id, "hasBiomarker")):
+        return
+    iri = ARI_BASE + local_id("Mark", ari_id, label, comment)
+    if iri in rec.by_iri:
+        raise SystemExit(f"{iri} exists but {ari_id} does not list it")
+    ind = ET.SubElement(rec.root, OWL + "NamedIndividual", {RDF + "about": iri})
+    ET.SubElement(ind, RDF + "type", {RDF + "resource": ARI_BASE + "ClinicalBiomarker"})
+    ET.SubElement(ind, ARI + "markerType").text = marker_type
+    ET.SubElement(ind, ARI + "ARI_Obsolete").text = "false"
+    ET.SubElement(ind, RDFS + "comment").text = comment
+    ET.SubElement(ind, RDFS + "label").text = label
+    ET.SubElement(rec.diseases[ari_id], ARI + "hasBiomarker", {RDF + "resource": iri})
+    rec.by_iri[iri] = ind
+    rec.changed[ari_id].append(f"Added ClinicalBiomarker: {label} ({comment})")
+
+
+def add_associated(rec, ari_id, name):
+    name = ARI_ID_SUFFIX.sub("", name)
+    name = name[0].upper() + name[1:]
+    value = ASSOCIATED.get((ari_id, name), name)
+    disease = rec.diseases[ari_id]
+    if value is None or value in [c.text for c in disease.findall(ARI + "ARI_AssociatedDisease")]:
+        return
+    ET.SubElement(disease, ARI + "ARI_AssociatedDisease").text = value
+    rec.changed[ari_id].append(f"Added associated disease: {value}")
+
+
+def proposal_parts(proposed):
+    """[(field, value)] of a second-pass proposal; field "symptom" has value (label, ARIS id or "new")."""
+    parts, field = [], None
+    for part in proposed.removeprefix("split: ").split("; "):
+        m = FIELD.match(part)
+        if m:
+            field = m.group(1)
+            parts.append((field, m.group(2)))
+        elif SYMPTOM_PART.match(part):
+            field = None
+            parts.append(("symptom", SYMPTOM_PART.match(part).groups()))
+        elif field:
+            parts.append((field, part))
+        else:
+            raise SystemExit(f"cannot read part {part!r} of proposal {proposed!r}")
+    return parts
+
+
+def apply_parts(rec, row):
+    ari_id = row["ari_id"]
+    m = DESCRIPTION.search(row["note"])
+    text, target = (m.group(1)[0].upper() + m.group(1)[1:], m.group(2)) if m else (None, None)
+    for field, value in proposal_parts(row["proposed"]):
+        if field == "symptom":
+            label, aris = value
+            described = text if target in (None, "each part", label) else None
+            add_symptom(rec, ari_id, label, aris, row["likelihood"], described)
+        elif field == "hasBiomarker":
+            add_biomarker(rec, ari_id, value)
+        elif field == "ARI_AssociatedDisease":
+            add_associated(rec, ari_id, value)
+
+
+def keep(rec, ari_id, individual):
+    """Check the Symptom individual is still listed and links to a SYMP or HPO term."""
+    iri = ARI_BASE + individual
+    if iri not in [r.get(RDF + "resource") for r in rec.diseases[ari_id].findall(ARI + "hasSymptom")]:
+        raise SystemExit(f"{individual} is to stay a symptom but {ari_id} does not list it")
+    cls = rec.classes[rec.by_iri[iri].find(ARI + "sharedConcept").get(RDF + "resource")]
+    links = [el.get(RDF + "resource") for tag in (RDFS + "subClassOf", SKOS + "exactMatch", SKOS + "broadMatch")
+             for el in cls.findall(tag)]
+    if not any(link.startswith(OBO) for link in links):
+        raise SystemExit(f"{individual}: its class {cls.get(RDF + 'about')} links to no SYMP or HPO term")
+
+
+def retire(rec, ari_id, individual):
+    """Unlist the Symptom individual and mark it obsolete."""
+    iri = ARI_BASE + individual
+    ind = rec.by_iri[iri]
+    for d, el in rec.diseases.items():
+        for ref in el.findall(ARI + "hasSymptom"):
+            if ref.get(RDF + "resource") == iri:
+                el.remove(ref)
+                rec.changed[d].append(f"Removed symptom '{ind.findtext(RDFS + 'label')}'")
+    for el in ind.findall(ARI + "ARI_Obsolete"):
+        el.text = "true"
+
+
 def apply_edit(rec, ari_id, entry, edit):
     kind, *args = edit
     disease = rec.diseases[ari_id]
@@ -294,27 +636,31 @@ def main():
     handled = set()
     for row in rows:
         ari_id, entry, proposed = row["ari_id"], row["entry"], row["proposed"]
-        if row["decision"] != "accept":
+        if row["decision"] in KEPT:
+            keep(rec, ari_id, row["individual"])
             continue
+        if row["decision"] == CATEGORY:
+            retire(rec, ari_id, row["individual"])
+            continue
+        if row["decision"] != "accept":
+            raise SystemExit(f"{ari_id} {entry!r}: no rule applies decision {row['decision']!r}")
         key = (ari_id, entry)
+        # Unlist the entry first, so a part that shares its class is still added.
+        if row["individual"] and not any(edit[0] == "restore" for edit in EDITS.get(key, [])):
+            retire(rec, ari_id, row["individual"])
         if key in EDITS:
             for edit in EDITS[key]:
                 apply_edit(rec, ari_id, entry, edit)
         elif key in HELD:
             check_held(rec, ari_id, entry, HELD[key])
+        elif proposed.startswith("split: ") or FIELD.match(proposed):
+            apply_parts(rec, row)
         elif STAGE_OR_POPULATION.match(proposed):
             text = HEADING_TEXT.get(entry, entry.rstrip(":"))
             describe(rec, ari_id, text, row["after"].split("; "))
         elif proposed == FREQUENCY:
             describe(rec, ari_id, entry.rstrip(":"), row["after"].split("; "), prop="likelihood")
-        elif NOTHING.match(proposed):
-            if row["individual"]:
-                ind = rec.by_iri[ARI_BASE + row["individual"]]
-                listed = [d for d, el in rec.diseases.items()
-                          if ind.get(RDF + "about") in [r.get(RDF + "resource") for r in el.findall(ARI + "hasSymptom")]]
-                if listed or ind.findtext(ARI + "ARI_Obsolete") != "true":
-                    raise SystemExit(f"{row['individual']} is to be dropped but is listed by {listed} or not obsolete")
-        else:
+        elif not NOTHING.match(proposed):
             raise SystemExit(f"{ari_id} {entry!r}: no rule applies proposal {proposed!r}")
         handled.add(key)
     unused = (set(EDITS) | set(HELD)) - handled
