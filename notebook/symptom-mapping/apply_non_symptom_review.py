@@ -57,7 +57,8 @@ NEW_CLASSES = {
 # ARIS classes the second pass names "(new)": label -> (parent, exact matches, broad matches). The
 # parent is an ARIS id, a SYMP id in ari_symp.owl, or the label of another class here. Matches are
 # HPO terms (checked against hp.obo 2026-09-01) and SYMP terms the slice holds, so the slice does
-# not change. A class gets the next free ARIS id when it is made.
+# not change; a class with no SYMP match here takes its parent's as a broadMatch. A class gets the
+# next free ARIS id when it is made.
 NEW_SYMPTOMS = {
     "Abdominal fullness": ("ARIS_0000004", [], ["SYMP:0000188"]),
     "Abdominal tenderness": ("ARIS_0000530", [], ["SYMP:0020065"]),
@@ -446,6 +447,9 @@ def ensure_symptom_class(rec, label):
         parents = [OBO + parent, ARI_BASE + "Symptom"]
     else:
         parents = [ensure_symptom_class(rec, parent).get(RDF + "about")]
+    if not any(curie.startswith("SYMP:") for curie in exact + broad):
+        # Report 4 needs a SYMP match on every class: the nearest is the parent's.
+        broad = broad + [symp_of(rec, parents[0])]
     number = 1 + max(int(iri.rsplit("_", 1)[1]) for iri in rec.classes)
     aris_id = f"ARIS_{number:07d}"
     cls = ET.SubElement(rec.symptoms, OWL + "Class", {RDF + "about": ARIS + aris_id})
@@ -459,6 +463,18 @@ def ensure_symptom_class(rec, label):
     rec.classes[ARIS + aris_id] = cls
     rec.class_by_label[label] = cls
     return cls
+
+
+def symp_of(rec, iri):
+    """The SYMP CURIE a parent stands for: itself, or an ARIS class's SYMP match."""
+    if iri.startswith(OBO + "SYMP_"):
+        return iri[len(OBO):].replace("_", ":")
+    cls = rec.classes[iri]
+    for tag in (SKOS + "exactMatch", SKOS + "broadMatch"):
+        for el in cls.findall(tag):
+            if el.get(RDF + "resource").startswith(OBO + "SYMP_"):
+                return el.get(RDF + "resource")[len(OBO):].replace("_", ":")
+    raise SystemExit(f"{iri} has no SYMP match")
 
 
 def add_symptom(rec, ari_id, label, aris, likelihood, description):

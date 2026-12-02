@@ -12,16 +12,17 @@ and whole diseases sat in symptom lists.
   broad`.
 - `apply_non_symptom_review.py` now reads a second-pass proposal from `proposed`. The 159 accepted
   entries are unlisted and made obsolete; in their place the diseases list 256 symptoms (74 on new
-  ARIS classes `ARIS:0000767`-`ARIS:0000839`, each with a parent and its HPO or SYMP match, checked
-  against hp.obo 2026-09-01), 32 clinical biomarkers and 24 associated diseases. Qualifiers in the
+  ARIS classes `ARIS:0000767`-`ARIS:0000839`, each with a parent, its HPO match where HPO has one
+  (checked against hp.obo 2026-09-01) and a SYMP match, its parent's where SYMP has none closer),
+  32 clinical biomarkers and 24 associated diseases. Qualifiers in the
   notes ("exertional", "in women") become the new symptoms' `symptomDescription`. A part a disease
   already lists is not added twice. Every change is logged in `ARI_ChangeLog`.
 - The 22 `re-search for symptom` / `symptom too broad` entries stay listed: the curator's rule is to
   keep them unless SYMP or HPO has a more specific symptom, and each already links to a SYMP or HPO
   term. The two `category system` entries ("Skin disorders", "Problems with metabolism") name a body
   system, so they are unlisted like the body-system headings.
-- The compound ARIS classes are left for #164; only obsolete entries link them now. Report 4 is not
-  rebuilt: `build_symptom_report.py` needs a local `symp.owl`.
+- The compound ARIS classes are left for #164; only obsolete entries link them now. Report 4's
+  Symptom Mapping sheet is rebuilt with the new classes (979 rows).
 
 ## claude/report-13-symptom-review-c87523
 
