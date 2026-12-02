@@ -29,6 +29,15 @@ class Term:
 
 
 @dataclass
+class LoincTerm(Term):
+    """A LOINC code with the axes the matcher reads: COMPONENT, SYSTEM (the specimen) and
+    COMMON_TEST_RANK (1 is the most used test; 0 means unranked)."""
+    component: str
+    system: str
+    rank: int
+
+
+@dataclass
 class Gene:
     hgnc_id: str
     symbol: str
@@ -178,7 +187,10 @@ def read_loinc(path):
                 continue
             names = [row["SHORTNAME"].strip(), row["COMPONENT"].strip()] + _split(row["RELATEDNAMES2"], ";")
             synonyms = list(dict.fromkeys(n for n in names if n))
-            terms[row["LOINC_NUM"]] = Term(row["LOINC_NUM"], row["LONG_COMMON_NAME"], synonyms, [], "")
+            terms[row["LOINC_NUM"]] = LoincTerm(
+                row["LOINC_NUM"], row["LONG_COMMON_NAME"], synonyms, [], "",
+                row["COMPONENT"].strip(), row["SYSTEM"].strip(), int(row["COMMON_TEST_RANK"] or 0),
+            )
     return terms
 
 

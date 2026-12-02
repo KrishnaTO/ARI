@@ -31699,6 +31699,7 @@
         <markerSensitivity>70–85%</markerSensitivity>
         <markerType>Imaging</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000008"/>
         <rdfs:comment>Ascending aortic aneurysm / root dilation on imaging</rdfs:comment>
         <rdfs:label>Aortic imaging</rdfs:label>
     </owl:NamedIndividual>
@@ -31711,6 +31712,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000043"/>
         <rdfs:comment>Proteinuria</rdfs:comment>
         <rdfs:label>Urine protein</rdfs:label>
     </owl:NamedIndividual>
@@ -31723,6 +31725,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Cytological</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000022"/>
         <rdfs:comment>Profound consumptive thrombocytopenia</rdfs:comment>
         <rdfs:label>Platelet count</rdfs:label>
     </owl:NamedIndividual>
@@ -31737,6 +31740,7 @@
         <markerSensitivity>70–85%</markerSensitivity>
         <markerType>Cytological</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000023"/>
         <rdfs:comment>Failure of cervical mucus penetration on postcoital testing</rdfs:comment>
         <rdfs:label>Postcoital test</rdfs:label>
     </owl:NamedIndividual>
@@ -31749,6 +31753,8 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000002"/>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000003"/>
         <rdfs:comment>Azotemia</rdfs:comment>
         <rdfs:label>Blood urea nitrogen and creatinine</rdfs:label>
     </owl:NamedIndividual>
@@ -31761,6 +31767,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000018"/>
         <rdfs:comment>Transient neonatal cholestasis and elevated hepatic transaminases</rdfs:comment>
         <rdfs:label>Liver function tests</rdfs:label>
     </owl:NamedIndividual>
@@ -31773,6 +31780,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000016"/>
         <rdfs:comment>Acute severe intravascular hemolysis</rdfs:comment>
         <rdfs:label>Hemolysis markers</rdfs:label>
     </owl:NamedIndividual>
@@ -31785,6 +31793,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Cytological</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000021"/>
         <rdfs:comment>Microangiopathic hemolytic anemia with schistocytes on blood smear</rdfs:comment>
         <rdfs:label>Peripheral blood smear</rdfs:label>
     </owl:NamedIndividual>
@@ -31797,6 +31806,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000032"/>
         <rdfs:comment>Hyperlipidemia</rdfs:comment>
         <rdfs:label>Serum lipids</rdfs:label>
     </owl:NamedIndividual>
@@ -31809,6 +31819,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000005"/>
         <rdfs:comment>Nephrotic-range proteinuria (&gt;3.5 g/24h)</rdfs:comment>
         <rdfs:label>24-hour urine protein</rdfs:label>
     </owl:NamedIndividual>
@@ -31821,6 +31832,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Cytological</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000013"/>
         <rdfs:comment>Low blood cell counts</rdfs:comment>
         <rdfs:label>Complete blood count</rdfs:label>
     </owl:NamedIndividual>
@@ -31833,6 +31845,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000035"/>
         <rdfs:comment>Hypogonadism</rdfs:comment>
         <rdfs:label>Sex hormone levels</rdfs:label>
     </owl:NamedIndividual>
@@ -31845,6 +31858,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000028"/>
         <rdfs:comment>Severe hypoalbuminemia (serum albumin &lt;3.0 g/dL)</rdfs:comment>
         <rdfs:label>Serum albumin</rdfs:label>
     </owl:NamedIndividual>
@@ -31857,6 +31871,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000040"/>
         <rdfs:comment>Hematuria</rdfs:comment>
         <rdfs:label>Urine blood</rdfs:label>
     </owl:NamedIndividual>
@@ -31869,6 +31884,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000039"/>
         <rdfs:comment>Secondary hypothyroidism</rdfs:comment>
         <rdfs:label>Thyroid function tests</rdfs:label>
     </owl:NamedIndividual>
@@ -31883,6 +31899,7 @@
         <markerSensitivity>95–100%</markerSensitivity>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000030"/>
         <rdfs:comment>Extreme elevation of serum creatine kinase (&gt;10–50× ULN)</rdfs:comment>
         <rdfs:label>Serum creatine kinase</rdfs:label>
     </owl:NamedIndividual>
@@ -31895,6 +31912,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Cytological</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000022"/>
         <rdfs:comment>Severe consumptive thrombocytopenia</rdfs:comment>
         <rdfs:label>Platelet count</rdfs:label>
     </owl:NamedIndividual>
@@ -31909,6 +31927,7 @@
         <markerSensitivity>90–100%</markerSensitivity>
         <markerType>Imaging</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000025"/>
         <rdfs:comment>Retinal perivascular cuffing, sheathing, and vascular leakage on angiography</rdfs:comment>
         <rdfs:label>Retinal angiography</rdfs:label>
     </owl:NamedIndividual>
@@ -31923,6 +31942,7 @@
         <markerSensitivity>90–100%</markerSensitivity>
         <markerType>Histopathological</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000038"/>
         <rdfs:comment>Total villous atrophy on small intestinal biopsy</rdfs:comment>
         <rdfs:label>Small intestinal biopsy</rdfs:label>
     </owl:NamedIndividual>
@@ -31935,6 +31955,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Cytological</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000021"/>
         <rdfs:comment>Microangiopathic hemolytic anemia with fragmented schistocytes</rdfs:comment>
         <rdfs:label>Peripheral blood smear</rdfs:label>
     </owl:NamedIndividual>
@@ -31947,6 +31968,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000031"/>
         <rdfs:comment>Low serum immunoglobulins (hypogammaglobulinemia)</rdfs:comment>
         <rdfs:label>Serum immunoglobulins</rdfs:label>
     </owl:NamedIndividual>
@@ -31959,6 +31981,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000009"/>
         <rdfs:comment>Severe, refractory hyperglycemia despite extreme doses of exogenous insulin (&gt;1,000 U/day)</rdfs:comment>
         <rdfs:label>Blood glucose</rdfs:label>
     </owl:NamedIndividual>
@@ -31973,6 +31996,7 @@
         <markerSensitivity>95–100%</markerSensitivity>
         <markerType>Histopathological</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000036"/>
         <rdfs:comment>Neutrophilic infiltrate at dermal-epidermal junction on biopsy</rdfs:comment>
         <rdfs:label>Skin biopsy</rdfs:label>
     </owl:NamedIndividual>
@@ -31985,6 +32009,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000041"/>
         <rdfs:comment>Lipiduria</rdfs:comment>
         <rdfs:label>Urine lipids</rdfs:label>
     </owl:NamedIndividual>
@@ -31997,6 +32022,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000031"/>
         <rdfs:comment>Low serum immunoglobulins (hypogammaglobulinemia)</rdfs:comment>
         <rdfs:label>Serum immunoglobulins</rdfs:label>
     </owl:NamedIndividual>
@@ -32009,6 +32035,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Physiological</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000010"/>
         <rdfs:comment>Low blood oxygen (hypoxemic respiratory failure)</rdfs:comment>
         <rdfs:label>Blood oxygen</rdfs:label>
     </owl:NamedIndividual>
@@ -32023,6 +32050,7 @@
         <markerSensitivity>100%</markerSensitivity>
         <markerType>Physiological</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000006"/>
         <rdfs:comment>Orthostatic heart rate increment ≥30 bpm (or ≥40 bpm in teens) within 10 min of standing</rdfs:comment>
         <rdfs:label>Active stand or tilt-table test</rdfs:label>
     </owl:NamedIndividual>
@@ -32037,6 +32065,7 @@
         <markerSensitivity>70–80%</markerSensitivity>
         <markerType>Cytological</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000026"/>
         <rdfs:comment>Spontaneous macroscopic or microscopic sperm agglutination in ejaculate</rdfs:comment>
         <rdfs:label>Semen analysis: sperm agglutination</rdfs:label>
     </owl:NamedIndividual>
@@ -32049,6 +32078,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000033"/>
         <rdfs:comment>High serum sodium (hypernatremia) when fluid access is restricted</rdfs:comment>
         <rdfs:label>Serum sodium</rdfs:label>
     </owl:NamedIndividual>
@@ -32063,6 +32093,7 @@
         <markerSensitivity>65–75%</markerSensitivity>
         <markerType>Cytological</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000027"/>
         <rdfs:comment>Markedly decreased progressive sperm forward motility</rdfs:comment>
         <rdfs:label>Semen analysis: sperm motility</rdfs:label>
     </owl:NamedIndividual>
@@ -32075,6 +32106,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000042"/>
         <rdfs:comment>Low urine osmolality (dilute urine)</rdfs:comment>
         <rdfs:label>Urine osmolality</rdfs:label>
     </owl:NamedIndividual>
@@ -32089,6 +32121,7 @@
         <markerType>Biochemical</markerType>
         <sourcePMID>https://pubmed.ncbi.nlm.nih.gov/27062967/</sourcePMID>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000012"/>
         <rdfs:comment>Endogenous insulin measure; low/undetectable in T1D</rdfs:comment>
         <rdfs:label>C-peptide</rdfs:label>
     </owl:NamedIndividual>
@@ -32103,6 +32136,7 @@
         <markerType>Biochemical</markerType>
         <sourcePMID>https://pubmed.ncbi.nlm.nih.gov/30609683/</sourcePMID>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000014"/>
         <rdfs:comment>&gt;=126 mg/dL after &gt;=8h fast</rdfs:comment>
         <rdfs:label>Fasting plasma glucose</rdfs:label>
     </owl:NamedIndividual>
@@ -32117,6 +32151,7 @@
         <markerType>Biochemical</markerType>
         <sourcePMID>https://pubmed.ncbi.nlm.nih.gov/30609683/</sourcePMID>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000015"/>
         <rdfs:comment>3-month glucose average; diagnosis &gt;=6.5%</rdfs:comment>
         <rdfs:label>HbA1c</rdfs:label>
     </owl:NamedIndividual>
@@ -32131,6 +32166,7 @@
         <markerType>Biochemical</markerType>
         <sourcePMID>https://pubmed.ncbi.nlm.nih.gov/30229690/</sourcePMID>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000017"/>
         <rdfs:comment>Elevated in DKA</rdfs:comment>
         <rdfs:label>Ketones (beta-hydroxybutyrate)</rdfs:label>
     </owl:NamedIndividual>
@@ -32145,6 +32181,7 @@
         <markerType>Biochemical</markerType>
         <sourcePMID>https://pubmed.ncbi.nlm.nih.gov/30609683/</sourcePMID>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000020"/>
         <rdfs:comment>75g load; 2h &gt;=200 mg/dL</rdfs:comment>
         <rdfs:label>OGTT</rdfs:label>
     </owl:NamedIndividual>
@@ -32159,6 +32196,7 @@
         <markerType>Biochemical</markerType>
         <sourcePMID>https://pubmed.ncbi.nlm.nih.gov/30609683/</sourcePMID>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000024"/>
         <rdfs:comment>&gt;=200 mg/dL with symptoms</rdfs:comment>
         <rdfs:label>Random plasma glucose</rdfs:label>
     </owl:NamedIndividual>
@@ -32171,6 +32209,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000033"/>
         <rdfs:comment>Refractory hyponatremia (SIADH-like)</rdfs:comment>
         <rdfs:label>Serum sodium</rdfs:label>
     </owl:NamedIndividual>
@@ -32183,6 +32222,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000028"/>
         <rdfs:comment>Severe hypoalbuminemia from protein-losing enteropathy</rdfs:comment>
         <rdfs:label>Serum albumin</rdfs:label>
     </owl:NamedIndividual>
@@ -32195,6 +32235,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000029"/>
         <rdfs:comment>Low serum calcium (hypocalcemia)</rdfs:comment>
         <rdfs:label>Serum calcium</rdfs:label>
     </owl:NamedIndividual>
@@ -32207,6 +32248,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000009"/>
         <rdfs:comment>Recurrent, severe spontaneous hypoglycemia, mainly 2–4 hours after a meal or after exercise</rdfs:comment>
         <rdfs:label>Blood glucose</rdfs:label>
     </owl:NamedIndividual>
@@ -32219,6 +32261,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000034"/>
         <rdfs:comment>Refractory extreme hypertriglyceridemia (&gt;1,000–2,000 mg/dL) with lactescent/milky serum</rdfs:comment>
         <rdfs:label>Serum triglycerides</rdfs:label>
     </owl:NamedIndividual>
@@ -32233,6 +32276,7 @@
         <markerSensitivity>95–100%</markerSensitivity>
         <markerType>Cytological</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000011"/>
         <rdfs:comment>Milky, opaque bronchoalveolar lavage fluid with PAS-positive proteinaceous material</rdfs:comment>
         <rdfs:label>Bronchoalveolar lavage fluid</rdfs:label>
     </owl:NamedIndividual>
@@ -32245,6 +32289,8 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000002"/>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000003"/>
         <rdfs:comment>High blood urea nitrogen and creatinine (acute renal failure, azotemia)</rdfs:comment>
         <rdfs:label>Blood urea nitrogen and creatinine</rdfs:label>
     </owl:NamedIndividual>
@@ -32257,6 +32303,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Cytological</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000013"/>
         <rdfs:comment>Transient neonatal thrombocytopenia or neutropenia</rdfs:comment>
         <rdfs:label>Complete blood count</rdfs:label>
     </owl:NamedIndividual>
@@ -32271,6 +32318,7 @@
         <markerSensitivity>85–95%</markerSensitivity>
         <markerType>Histopathological</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000037"/>
         <rdfs:comment>Reduced intraepidermal nerve fiber density on skin punch biopsy</rdfs:comment>
         <rdfs:label>Skin punch biopsy: intraepidermal nerve fiber density</rdfs:label>
     </owl:NamedIndividual>
@@ -32283,6 +32331,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000007"/>
         <rdfs:comment>Secondary adrenal insufficiency</rdfs:comment>
         <rdfs:label>Adrenal function tests</rdfs:label>
     </owl:NamedIndividual>
@@ -32295,6 +32344,8 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000001"/>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000004"/>
         <rdfs:comment>Fulminant ketoacidosis</rdfs:comment>
         <rdfs:label>Blood ketones and pH</rdfs:label>
     </owl:NamedIndividual>
@@ -32309,6 +32360,7 @@
         <markerSensitivity>75–85%</markerSensitivity>
         <markerType>Cytological</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000023"/>
         <rdfs:comment>Severely abnormal post-coital test (poor sperm motility and survival in cervical mucus)</rdfs:comment>
         <rdfs:label>Postcoital test</rdfs:label>
     </owl:NamedIndividual>
@@ -32321,6 +32373,7 @@
         <rdf:type rdf:resource="http://www.aurint.org/ontologies/ari-disease#ClinicalBiomarker"/>
         <markerType>Biochemical</markerType>
         <ARI_Obsolete>false</ARI_Obsolete>
+        <sharedConcept rdf:resource="http://www.aurint.org/ontologies/ari-biomarkers#ARIB_0000019"/>
         <rdfs:comment>Marked elevation of liver transaminases (transaminitis)</rdfs:comment>
         <rdfs:label>Liver transaminases</rdfs:label>
     </owl:NamedIndividual>

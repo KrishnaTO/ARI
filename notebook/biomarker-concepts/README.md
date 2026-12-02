@@ -6,11 +6,12 @@ Tooling that ties every autoantibody, antigen and clinical biomarker entry of
 HGNC, ChEBI, LOINC). The design is in
 [`docs/superpowers/specs/2026-10-26-biomarker-concepts-design.md`](../../docs/superpowers/specs/2026-10-26-biomarker-concepts-design.md).
 
-**This tooling adds no concepts yet.** `ari_biomarkers.owl` is still empty. The concepts arrive in
-three review PRs, one per kind, in this order: `antibodies`, then `antigens`, then `tests`. The
-`antigens` PR also proposes the antibody → antigen `targetsAntigen` links. Until they land, the
-validator reports every unlinked entry as a `biomarker-unmapped` warning (702 today: 357 antibodies,
-327 antigens, 18 tests).
+The concepts arrive in three review PRs, one per kind: `antibodies`, `antigens` and `tests`. The
+`antigens` PR also proposes the antibody → antigen `targetsAntigen` links. `apply_review.py` numbers
+new classes when it applies, so the three can merge in any order. The `tests` review
+(`review/tests.tsv`) came first, after report 13 added 32 clinical biomarkers. Until a kind lands,
+the validator reports each of its unlinked entries as a `biomarker-unmapped` warning (684 with the
+`tests` preview applied: 357 antibodies, 327 antigens).
 
 ## How the OWL holds it
 
@@ -39,13 +40,21 @@ All six sources are read from `data/2-databases/` (untracked; see `CLAUDE.md`). 
 | Protein Ontology (PR) | `pro_nonreasoned.obo` | 73.1, 2026-09-15 | antigen terms; `ari_pr.owl` |
 | ChEBI | `chebi_lite.obo` | chebi/256, 2026-10-06 | antigen terms; `ari_chebi.owl` |
 | HGNC | `hgnc_complete_set.txt` | downloaded 2026-10-27 (the file has no version) | gene symbols and names; `ari_hgnc.owl` |
-| LOINC | `loinc/LoincTable/Loinc.csv` (unpack the LOINC download into `loinc/`) | **not yet downloaded** | test terms; `ari_loinc.owl` |
+| LOINC | `loinc/LoincTable/Loinc.csv` (unpack the LOINC download into `loinc/`) | 2.83 | test terms; `ari_loinc.owl` |
 | IEDB | `iedb/bcell_full_v3.csv` (extract it from `bcell_full_v3.zip`, the B-cell assay export, into `iedb/`) | **not yet downloaded** | the antigen each antibody binds |
 
 LOINC needs a loinc.org login and the IEDB export comes from iedb.org's database export, so the
-user downloads both. **Until those files arrive, the LOINC reader and the IEDB column names have
-been tested only on small inline samples**, not on the real files. Expect to fix a column name or
-two on the first real run of `--kind tests` or `--kind antigens`.
+user downloads both. **Until the IEDB file arrives, its column names have been tested only on small
+inline samples**, not on the real file. Expect to fix a column name or two on the first real run of
+`--kind antigens`.
+
+A test label matches LOINC in two ways. First by name: a code's long common name (`exactMatch`), or
+its short name, component or related names (`closeMatch`). Many codes share a related name, so the
+code with the best `COMMON_TEST_RANK` wins, and the row is a judgement. Failing that, by specimen: a
+label that opens with Serum, Plasma, Blood or Urine names a LOINC `COMPONENT` measured in that
+specimen ("Serum albumin" is Albumin in Ser/Plas, `1751-7`), again the most common such test, as a
+judgement `closeMatch`. Panels ("Complete blood count") and procedures match neither way, so they come
+out as `no_term`; reject those and add the LOINC code after merge, as the table's notes suggest.
 
 The four slices (`ari_pr.owl`, `ari_chebi.owl`, `ari_hgnc.owl`, `ari_loinc.owl`) are generated and
 never edited by hand. `ari_loinc.owl` carries LOINC's licence notice.

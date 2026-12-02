@@ -504,25 +504,65 @@ def match_antigen(labels, index):
     return [], f"no HGNC gene or ChEBI term is named {', '.join(map(repr, candidates))}", False
 
 
+# A label that opens with a specimen names a LOINC COMPONENT measured in one of these SYSTEMs.
+SPECIMENS = {
+    "serum": ("Ser/Plas", "Ser"),
+    "plasma": ("Ser/Plas", "Plas"),
+    "blood": ("Bld", "Ser/Plas", "BldA", "BldV", "BldC"),
+    "urine": ("Urine",),
+}
+
+
+class LoincIndex(NamedTuple):
+    names: dict  # compact name -> [(how, term)], most common test first
+    parts: dict  # (compact COMPONENT, SYSTEM) -> [term], most common test first
+
+
+def loinc_order(term):
+    """Most common test first (COMMON_TEST_RANK 1 up, unranked last), then by code number."""
+    number, _, check = term.id.partition("-")
+    return term.rank == 0, term.rank, int(number), check
+
+
 def loinc_index(loinc):
-    index = defaultdict(list)
-    for term in sorted(loinc.values(), key=lambda t: t.id):
-        index[compact(term.label)].append(("name", term))
+    names_, parts = defaultdict(list), defaultdict(list)
+    for term in sorted(loinc.values(), key=loinc_order):
+        names_[compact(term.label)].append(("name", term))
         for synonym in term.synonyms:
-            index[compact(synonym)].append(("other name", term))
-    return index
+            names_[compact(synonym)].append(("other name", term))
+        parts[(compact(term.component), term.system)].append(term)
+    return LoincIndex(names_, parts)
+
+
+def specimen_hit(labels, parts):
+    """(label, term, all hits) for the first label that is a specimen and a COMPONENT measured in it."""
+    for label in labels:
+        specimen, _, component = label.partition(" ")
+        found = [t for system in SPECIMENS.get(specimen.casefold(), ())
+                 for t in parts.get((compact(component), system), [])]
+        if found:
+            found.sort(key=loinc_order)
+            return label, found[0], found
+    return None
 
 
 def match_test(labels, index):
-    hit = first_hit(labels, index, ("name",))
-    if not hit:
-        return [], f"no LOINC name is {', '.join(map(repr, labels))}"
-    name, how, term, found = hit
-    others = len({t.id for _, t in found}) - 1
-    action = "exactMatch" if how == "name" else "closeMatch"
-    return [Match(action, to_iri("loinc", term.id), term_label(term),
-                  f"{name!r} is a LOINC {how} of {term.id}" + (f"; {others} other code(s) too" if others else ""),
-                  how != "name" or others > 0)], ""
+    hit = first_hit(labels, index.names, ("name",))
+    if hit:
+        name, how, term, found = hit
+        others = len({t.id for _, t in found}) - 1
+        action = "exactMatch" if how == "name" else "closeMatch"
+        return [Match(action, to_iri("loinc", term.id), term_label(term),
+                      f"{name!r} is a LOINC {how} of {term.id}" + (f"; {others} other code(s) too" if others else ""),
+                      how != "name" or others > 0)], ""
+    hit = specimen_hit(labels, index.parts)
+    if hit:
+        label, term, found = hit
+        others = len(found) - 1
+        return [Match("closeMatch", to_iri("loinc", term.id), term_label(term),
+                      f"{label!r} is {term.component!r} in {term.system} ({term.id}), the most common such test"
+                      + (f"; {others} other code(s) too" if others else ""), True)], ""
+    return [], f"no LOINC name is {', '.join(map(repr, labels))}, nor a specimen and its component"
 
 
 def matcher(kind, srcs):
