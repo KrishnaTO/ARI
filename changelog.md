@@ -1,5 +1,29 @@
 # Changelog
 
+## claude/project-thread-a0w16i
+
+Applies the curator's decisions on report 13's second pass (2026-12-02) to the ontology. The 183
+rows listed symptoms that are not one symptom; while they stayed, a query for the diseases with
+fatigue or seizures missed every disease that listed them only inside a compound, and test results
+and whole diseases sat in symptom lists.
+
+- `decision` in `13_Non_Symptom_Review.tsv` now holds the curator's call on all 183 rows, copied from
+  the reviewed workbook: 159 `accept`, 21 `re-search for symptom`, 2 `category system`, 1 `symptom too
+  broad`.
+- `apply_non_symptom_review.py` now reads a second-pass proposal from `proposed`. The 159 accepted
+  entries are unlisted and made obsolete; in their place the diseases list 256 symptoms (74 on new
+  ARIS classes `ARIS:0000767`-`ARIS:0000839`, each with a parent, its HPO match where HPO has one
+  (checked against hp.obo 2026-09-01) and a SYMP match, its parent's where SYMP has none closer),
+  32 clinical biomarkers and 24 associated diseases. Qualifiers in the
+  notes ("exertional", "in women") become the new symptoms' `symptomDescription`. A part a disease
+  already lists is not added twice. Every change is logged in `ARI_ChangeLog`.
+- The 22 `re-search for symptom` / `symptom too broad` entries stay listed: the curator's rule is to
+  keep them unless SYMP or HPO has a more specific symptom, and each already links to a SYMP or HPO
+  term. The two `category system` entries ("Skin disorders", "Problems with metabolism") name a body
+  system, so they are unlisted like the body-system headings.
+- The compound ARIS classes are left for #164; only obsolete entries link them now. Report 4's
+  Symptom Mapping sheet is rebuilt with the new classes (979 rows).
+
 ## claude/report-13-symptom-review-c87523
 
 Adds a second pass to report 13 (`13_Non_Symptom_Review.tsv`): every symptom a disease lists, not
