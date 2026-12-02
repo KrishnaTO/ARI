@@ -9596,6 +9596,832 @@
         <skos:broadMatch rdf:resource="http://purl.obolibrary.org/obo/SYMP_0019176"/>
         <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0030973"/>
     </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000767 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000767">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000386"/>
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#Symptom"/>
+        <oboInOwl:id>ARIS:0000767</oboInOwl:id>
+        <rdfs:label>Red lips</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000768 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000768">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000386"/>
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#Symptom"/>
+        <oboInOwl:id>ARIS:0000768</oboInOwl:id>
+        <rdfs:label>Dry, cracked lips</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0040181"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000769 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000769">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000080"/>
+        <oboInOwl:id>ARIS:0000769</oboInOwl:id>
+        <rdfs:label>Nail pitting</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0001803"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000770 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000770">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000080"/>
+        <oboInOwl:id>ARIS:0000770</oboInOwl:id>
+        <rdfs:label>White spots on nails</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0001820"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000771 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000771">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000080"/>
+        <oboInOwl:id>ARIS:0000771</oboInOwl:id>
+        <rdfs:label>Rough nails</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0030804"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000772 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000772">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000004"/>
+        <oboInOwl:id>ARIS:0000772</oboInOwl:id>
+        <rdfs:label>Abdominal fullness</rdfs:label>
+        <skos:broadMatch rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000188"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000773 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000773">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000183"/>
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#Symptom"/>
+        <oboInOwl:id>ARIS:0000773</oboInOwl:id>
+        <rdfs:label>Myokymia</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0002411"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000774 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000774">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000183"/>
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#Symptom"/>
+        <oboInOwl:id>ARIS:0000774</oboInOwl:id>
+        <rdfs:label>Muscle fasciculations</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0002380"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000775 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000775">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000486"/>
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#Symptom"/>
+        <oboInOwl:id>ARIS:0000775</oboInOwl:id>
+        <rdfs:label>Reduced urine output</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0100520"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000776 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000776">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000459"/>
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#Symptom"/>
+        <oboInOwl:id>ARIS:0000776</oboInOwl:id>
+        <rdfs:label>Gastrointestinal dysmotility</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0002579"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000777 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000777">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000776"/>
+        <oboInOwl:id>ARIS:0000777</oboInOwl:id>
+        <rdfs:label>Gastroparesis</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0002578"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000778 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000778">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000776"/>
+        <oboInOwl:id>ARIS:0000778</oboInOwl:id>
+        <rdfs:label>Intestinal pseudo-obstruction</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0004389"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000779 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000779">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000543"/>
+        <oboInOwl:id>ARIS:0000779</oboInOwl:id>
+        <rdfs:label>Perioral tingling</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000780 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000780">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000543"/>
+        <oboInOwl:id>ARIS:0000780</oboInOwl:id>
+        <rdfs:label>Tingling of tongue</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000781 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000781">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000385"/>
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#Symptom"/>
+        <oboInOwl:id>ARIS:0000781</oboInOwl:id>
+        <rdfs:label>Laryngospasm</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0025425"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000782 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000782">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000485"/>
+        <oboInOwl:id>ARIS:0000782</oboInOwl:id>
+        <rdfs:label>Unrefreshing sleep</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_5200292"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000783 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000783">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000565"/>
+        <oboInOwl:id>ARIS:0000783</oboInOwl:id>
+        <rdfs:label>Central scotoma</rdfs:label>
+        <skos:broadMatch rdf:resource="http://purl.obolibrary.org/obo/SYMP_0020009"/>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0000603"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000784 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000784">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000475"/>
+        <oboInOwl:id>ARIS:0000784</oboInOwl:id>
+        <rdfs:label>Cyanosis</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0000961"/>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000537"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000785 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000785">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000245"/>
+        <oboInOwl:id>ARIS:0000785</oboInOwl:id>
+        <rdfs:label>Cerebellar ataxia</rdfs:label>
+        <skos:broadMatch rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000005"/>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0001251"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000786 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000786">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000245"/>
+        <oboInOwl:id>ARIS:0000786</oboInOwl:id>
+        <rdfs:label>Sensory ataxia</rdfs:label>
+        <skos:broadMatch rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000005"/>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0010871"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000787 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000787">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000016"/>
+        <oboInOwl:id>ARIS:0000787</oboInOwl:id>
+        <rdfs:label>Stupor</rdfs:label>
+        <skos:broadMatch rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000482"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000788 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000788">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000042"/>
+        <oboInOwl:id>ARIS:0000788</oboInOwl:id>
+        <rdfs:label>Mucosal blisters</rdfs:label>
+        <skos:broadMatch rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000009"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000789 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000789">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000092"/>
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#Symptom"/>
+        <oboInOwl:id>ARIS:0000789</oboInOwl:id>
+        <rdfs:label>Mucosal erosions</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000790 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000790">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000180"/>
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#Symptom"/>
+        <oboInOwl:id>ARIS:0000790</oboInOwl:id>
+        <rdfs:label>Enlarged liver</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0002240"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000791 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000791">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SYMP_0019141"/>
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#Symptom"/>
+        <oboInOwl:id>ARIS:0000791</oboInOwl:id>
+        <rdfs:label>Enlarged spleen</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0001744"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000792 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000792">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SYMP_0019141"/>
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#Symptom"/>
+        <oboInOwl:id>ARIS:0000792</oboInOwl:id>
+        <rdfs:label>Swollen lymph nodes</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0002716"/>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000521"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000793 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000793">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000424"/>
+        <oboInOwl:id>ARIS:0000793</oboInOwl:id>
+        <rdfs:label>Recurrent sinopulmonary infections</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0005425"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000794 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000794">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000454"/>
+        <oboInOwl:id>ARIS:0000794</oboInOwl:id>
+        <rdfs:label>Status epilepticus</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0002133"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000795 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000795">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000254"/>
+        <oboInOwl:id>ARIS:0000795</oboInOwl:id>
+        <rdfs:label>Chorea</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0002072"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000796 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000796">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000009"/>
+        <oboInOwl:id>ARIS:0000796</oboInOwl:id>
+        <rdfs:label>Catatonia</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000797 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000797">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SYMP_0019163"/>
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#Symptom"/>
+        <oboInOwl:id>ARIS:0000797</oboInOwl:id>
+        <rdfs:label>Abnormal eye movements</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0000496"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000798 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000798">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000797"/>
+        <oboInOwl:id>ARIS:0000798</oboInOwl:id>
+        <rdfs:label>Opsoclonus</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0010543"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000799 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000799">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000485"/>
+        <oboInOwl:id>ARIS:0000799</oboInOwl:id>
+        <rdfs:label>Abnormal behavior during sleep</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0025234"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000800 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000800">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000485"/>
+        <oboInOwl:id>ARIS:0000800</oboInOwl:id>
+        <rdfs:label>Sleep apnea</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0010535"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000801 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000801">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000254"/>
+        <oboInOwl:id>ARIS:0000801</oboInOwl:id>
+        <rdfs:label>Dystonia</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0001332"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000802 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000802">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000482"/>
+        <oboInOwl:id>ARIS:0000802</oboInOwl:id>
+        <rdfs:label>Warm, moist skin</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000803 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000803">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000163"/>
+        <oboInOwl:id>ARIS:0000803</oboInOwl:id>
+        <rdfs:label>Anasarca</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0012050"/>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000433"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000804 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000804">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000417"/>
+        <oboInOwl:id>ARIS:0000804</oboInOwl:id>
+        <rdfs:label>Maculopapular rash</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0040186"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000805 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000805">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000582"/>
+        <oboInOwl:id>ARIS:0000805</oboInOwl:id>
+        <rdfs:label>Cachexia</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0004326"/>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000402"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000806 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000806">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000417"/>
+        <oboInOwl:id>ARIS:0000806</oboInOwl:id>
+        <rdfs:label>Psoriasis-like rash</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0003765"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000807 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000807">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000530"/>
+        <oboInOwl:id>ARIS:0000807</oboInOwl:id>
+        <rdfs:label>Abdominal tenderness</rdfs:label>
+        <skos:broadMatch rdf:resource="http://purl.obolibrary.org/obo/SYMP_0020065"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000808 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000808">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000057"/>
+        <oboInOwl:id>ARIS:0000808</oboInOwl:id>
+        <rdfs:label>Tenesmus</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0012702"/>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000648"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000809 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000809">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000459"/>
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#Symptom"/>
+        <oboInOwl:id>ARIS:0000809</oboInOwl:id>
+        <rdfs:label>Malabsorption</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0002024"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000810 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000810">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000079"/>
+        <oboInOwl:id>ARIS:0000810</oboInOwl:id>
+        <rdfs:label>Excess hair growth</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0001007"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000811 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000811">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000196"/>
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#Symptom"/>
+        <oboInOwl:id>ARIS:0000811</oboInOwl:id>
+        <rdfs:label>Virilization</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000812 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000812">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000254"/>
+        <oboInOwl:id>ARIS:0000812</oboInOwl:id>
+        <rdfs:label>Exaggerated startle</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0002267"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000813 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000813">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000254"/>
+        <oboInOwl:id>ARIS:0000813</oboInOwl:id>
+        <rdfs:label>Myoclonus</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0001336"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000814 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000814">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000287"/>
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#Symptom"/>
+        <oboInOwl:id>ARIS:0000814</oboInOwl:id>
+        <rdfs:label>Slow heartbeat</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0001662"/>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000231"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000815 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000815">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000789"/>
+        <oboInOwl:id>ARIS:0000815</oboInOwl:id>
+        <rdfs:label>Oral mucosal erosions</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000816 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000816">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000275"/>
+        <oboInOwl:id>ARIS:0000816</oboInOwl:id>
+        <rdfs:label>Lichenoid lesions</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0031452"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000817 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000817">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000275"/>
+        <oboInOwl:id>ARIS:0000817</oboInOwl:id>
+        <rdfs:label>Target lesions</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000818 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000818">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000174"/>
+        <oboInOwl:id>ARIS:0000818</oboInOwl:id>
+        <rdfs:label>Conjunctivitis</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0000509"/>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000128"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000819 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000819">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000350"/>
+        <oboInOwl:id>ARIS:0000819</oboInOwl:id>
+        <rdfs:label>Flank pain</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0030157"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000820 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000820">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000432"/>
+        <oboInOwl:id>ARIS:0000820</oboInOwl:id>
+        <rdfs:label>Red fingers or toes</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000821 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000821">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000350"/>
+        <oboInOwl:id>ARIS:0000821</oboInOwl:id>
+        <rdfs:label>Allodynia</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0012533"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000822 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000822">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000745"/>
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#Symptom"/>
+        <oboInOwl:id>ARIS:0000822</oboInOwl:id>
+        <rdfs:label>Dysesthesia</rdfs:label>
+        <skos:broadMatch rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000536"/>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0012534"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000823 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000823">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000350"/>
+        <oboInOwl:id>ARIS:0000823</oboInOwl:id>
+        <rdfs:label>Hyperalgesia</rdfs:label>
+        <skos:broadMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0012534"/>
+        <skos:broadMatch rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000300"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000824 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000824">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000488"/>
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#Symptom"/>
+        <oboInOwl:id>ARIS:0000824</oboInOwl:id>
+        <rdfs:label>Altered sweating</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0040127"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000825 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000825">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000417"/>
+        <oboInOwl:id>ARIS:0000825</oboInOwl:id>
+        <rdfs:label>V-sign rash</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0025536"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000826 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000826">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000417"/>
+        <oboInOwl:id>ARIS:0000826</oboInOwl:id>
+        <rdfs:label>Shawl sign rash</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0025535"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000827 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000827">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000475"/>
+        <oboInOwl:id>ARIS:0000827</oboInOwl:id>
+        <rdfs:label>Poikiloderma</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0001029"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000828 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000828">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000797"/>
+        <oboInOwl:id>ARIS:0000828</oboInOwl:id>
+        <rdfs:label>Limited eye movement</rdfs:label>
+        <skos:broadMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0000496"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000829 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000829">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000031"/>
+        <oboInOwl:id>ARIS:0000829</oboInOwl:id>
+        <rdfs:label>Agitation</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0000713"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000830 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000830">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000514"/>
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#Symptom"/>
+        <oboInOwl:id>ARIS:0000830</oboInOwl:id>
+        <rdfs:label>Pulmonary aspiration</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0002835"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000831 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000831">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000498"/>
+        <oboInOwl:id>ARIS:0000831</oboInOwl:id>
+        <rdfs:label>Neck stiffness</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0025258"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000832 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000832">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000098"/>
+        <oboInOwl:id>ARIS:0000832</oboInOwl:id>
+        <rdfs:label>Delirium</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0031258"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000833 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000833">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000480"/>
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#Symptom"/>
+        <oboInOwl:id>ARIS:0000833</oboInOwl:id>
+        <rdfs:label>Autonomic dysfunction</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0012332"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000834 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000834">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000336"/>
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#Symptom"/>
+        <oboInOwl:id>ARIS:0000834</oboInOwl:id>
+        <rdfs:label>Transient focal neurological deficits</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000835 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000835">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000682"/>
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#Symptom"/>
+        <oboInOwl:id>ARIS:0000835</oboInOwl:id>
+        <rdfs:label>Derealization</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_5200218"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000836 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000836">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000031"/>
+        <oboInOwl:id>ARIS:0000836</oboInOwl:id>
+        <rdfs:label>Apathy</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0000741"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000837 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000837">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SYMP_0000682"/>
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-disease#Symptom"/>
+        <oboInOwl:id>ARIS:0000837</oboInOwl:id>
+        <rdfs:label>Altered perception</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_5200216"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000838 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000838">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000031"/>
+        <oboInOwl:id>ARIS:0000838</oboInOwl:id>
+        <rdfs:label>Hypersexuality</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_5200321"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000839 -->
+
+    <owl:Class rdf:about="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000839">
+        <rdfs:subClassOf rdf:resource="http://www.aurint.org/ontologies/ari-symptoms#ARIS_0000031"/>
+        <oboInOwl:id>ARIS:0000839</oboInOwl:id>
+        <rdfs:label>Disinhibition</rdfs:label>
+        <skos:exactMatch rdf:resource="http://purl.obolibrary.org/obo/HP_0000734"/>
+    </owl:Class>
 </rdf:RDF>
 
 

@@ -119,8 +119,12 @@ Run every line from the repository root; Java for the formatter is in WSL (see `
   it after `build_non_symptom_review.py`, which keeps these rows on later rebuilds.
 - **`apply_non_symptom_review.py`** applies report 13's accepted decisions to `ari_disease.owl` and
   `ari_symptoms.owl`. Each accepted row is either an edit, content the record already holds (it
-  checks that it is there), or nothing to do. It stops on a row no rule covers. A rerun changes
-  nothing. Format both files, then rerun `build_symptom_report.py` and `build_non_symptom_review.py`.
+  checks that it is there), or nothing to do; a second-pass row is read from its `proposed`
+  (`split:` parts become Symptom individuals, biomarkers and associated diseases, with new ARIS
+  classes from `NEW_SYMPTOMS`). The row's own entry is then unlisted and made obsolete. The other
+  decisions: `re-search for symptom` and `symptom too broad` keep the entry (it checks it still links
+  a SYMP or HPO term), `category system` unlists it. It stops on a row or decision no rule covers. A
+  rerun changes nothing. Format both files, then rerun `build_symptom_report.py` and `build_non_symptom_review.py`.
 
 ## Counts
 
